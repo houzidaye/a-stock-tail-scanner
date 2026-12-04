@@ -1,0 +1,126 @@
+{
+  "scan_time": "2026-12-04T23:24:39.390684",
+  "date": "2026-12-04",
+  "time_tag": "2324",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "688371",
+      "name": "菲沃泰",
+      "gain_pct": 5.0,
+      "volume_ratio": 1.53,
+      "turnover": 7.26,
+      "float_mv_yi": 78.17,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.31x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=22.13/MA10=19.38/MA20=19.52"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价200min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "002567",
+      "name": "唐人神",
+      "gain_pct": 3.19,
+      "volume_ratio": 2.56,
+      "turnover": 5.54,
+      "float_mv_yi": 55.55,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能2.03x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=3.83/MA10=3.84/MA20=3.79"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价199min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002987",
+      "name": "京北方",
+      "gain_pct": 3.95,
+      "volume_ratio": 3.33,
+      "turnover": 6.34,
+      "float_mv_yi": 109.5,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能2.37x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=10.04/MA10=9.57/MA20=9.82"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价228min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300674",
+      "name": "宇信科技",
+      "gain_pct": 3.11,
+      "volume_ratio": 2.39,
+      "turnover": 9.21,
+      "float_mv_yi": 107.17,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.94x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=14.49/MA10=13.61/MA20=13.81"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价227min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
