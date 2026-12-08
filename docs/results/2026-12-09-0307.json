@@ -1,0 +1,179 @@
+{
+  "scan_time": "2026-12-09T03:07:18.228968",
+  "date": "2026-12-09",
+  "time_tag": "0307",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "600171",
+      "name": "上海贝岭",
+      "gain_pct": 3.21,
+      "volume_ratio": 2.17,
+      "turnover": 8.85,
+      "float_mv_yi": 161.85,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.62x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=21.14/MA10=19.87/MA20=19.63"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价13min/跑赢大盘81%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "601086",
+      "name": "国芳集团",
+      "gain_pct": 4.99,
+      "volume_ratio": 1.17,
+      "turnover": 8.37,
+      "float_mv_yi": 72.86,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.17x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=10.71/MA10=10.98/MA20=10.93"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价66min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "601778",
+      "name": "晶科科技",
+      "gain_pct": 3.38,
+      "volume_ratio": 3.44,
+      "turnover": 8.53,
+      "float_mv_yi": 113.93,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能2.25x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=2.88/MA10=2.81/MA20=2.89"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价125min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "gain_pct": 3.54,
+      "volume_ratio": 2.45,
+      "turnover": 8.28,
+      "float_mv_yi": 99.37,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.80x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=17.41/MA10=16.16/MA20=16.02"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价200min/跑赢大盘0%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "000592",
+      "name": "平潭发展",
+      "gain_pct": 4.36,
+      "volume_ratio": 1.2,
+      "turnover": 6.88,
+      "float_mv_yi": 114.71,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.20x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=5.86/MA10=5.89/MA20=6.04"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价4min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002716",
+      "name": "湖南白银",
+      "gain_pct": 4.99,
+      "volume_ratio": 1.27,
+      "turnover": 7.09,
+      "float_mv_yi": 166.06,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.17x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=7.05/MA10=6.95/MA20=6.94"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价8min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
