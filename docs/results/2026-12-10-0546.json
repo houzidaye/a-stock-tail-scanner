@@ -1,0 +1,206 @@
+{
+  "scan_time": "2026-12-10T05:46:22.400275",
+  "date": "2026-12-10",
+  "time_tag": "0546",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "688392",
+      "name": "骄成超声",
+      "gain_pct": 3.89,
+      "volume_ratio": 1.03,
+      "turnover": 6.54,
+      "float_mv_yi": 152.77,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.98x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=127.31/MA10=118.49/MA20=109.46"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价2min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "000506",
+      "name": "招金黄金",
+      "gain_pct": 3.01,
+      "volume_ratio": 1.49,
+      "turnover": 9.66,
+      "float_mv_yi": 140.05,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.26x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=13.91/MA10=13.55/MA20=13.10"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价35min/跑赢大盘53%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "002979",
+      "name": "雷赛智能",
+      "gain_pct": 3.98,
+      "volume_ratio": 1.47,
+      "turnover": 7.81,
+      "float_mv_yi": 115.33,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.32x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=49.22/MA10=48.75/MA20=47.91"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价94min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "300130",
+      "name": "新国都",
+      "gain_pct": 4.21,
+      "volume_ratio": 1.09,
+      "turnover": 6.47,
+      "float_mv_yi": 79.61,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.96x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=17.79/MA10=16.82/MA20=16.36"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价135min/跑赢大盘59%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300331",
+      "name": "苏大维格",
+      "gain_pct": 3.27,
+      "volume_ratio": 1.23,
+      "turnover": 6.73,
+      "float_mv_yi": 71.57,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.18x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=32.02/MA10=32.01/MA20=31.30"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价218min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300461",
+      "name": "田中精机",
+      "gain_pct": 4.78,
+      "volume_ratio": 1.02,
+      "turnover": 8.03,
+      "float_mv_yi": 61.86,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.04x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=40.54/MA10=40.01/MA20=39.37"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价83min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "300766",
+      "name": "每日互动",
+      "gain_pct": 3.97,
+      "volume_ratio": 1.26,
+      "turnover": 6.6,
+      "float_mv_yi": 71.22,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.28x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=19.49/MA10=19.26/MA20=18.95"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价162min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
