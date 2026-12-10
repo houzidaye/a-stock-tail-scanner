@@ -1,0 +1,268 @@
+{
+  "scan_time": "2026-12-11T07:31:12.826755",
+  "date": "2026-12-11",
+  "time_tag": "0731",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "920186",
+      "name": "中科仪",
+      "fail_at": "history_fetch"
+    },
+    {
+      "code": "600114",
+      "name": "东睦股份",
+      "gain_pct": 3.31,
+      "volume_ratio": 2.48,
+      "turnover": 7.59,
+      "float_mv_yi": 131.93,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.86x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=19.38/MA10=19.13/MA20=18.29"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价147min/跑赢大盘84%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停3次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "601595",
+      "name": "上海电影",
+      "gain_pct": 4.36,
+      "volume_ratio": 1.14,
+      "turnover": 5.45,
+      "float_mv_yi": 135.13,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.17x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=28.81/MA10=30.65/MA20=32.13"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价63min/跑赢大盘88%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "603031",
+      "name": "安孚科技",
+      "gain_pct": 5.0,
+      "volume_ratio": 2.23,
+      "turnover": 7.98,
+      "float_mv_yi": 88.72,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.81x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=25.88/MA10=26.53/MA20=25.29"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价160min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "688605",
+      "name": "先锋精科",
+      "gain_pct": 3.81,
+      "volume_ratio": 1.94,
+      "turnover": 7.86,
+      "float_mv_yi": 72.94,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.63x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=64.65/MA10=65.42/MA20=63.49"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价178min/跑赢大盘34%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "688727",
+      "name": "恒坤新材",
+      "gain_pct": 3.5,
+      "volume_ratio": 1.19,
+      "turnover": 5.09,
+      "float_mv_yi": 79.41,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.23x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=27.29/MA10=27.75/MA20=27.59"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价190min/跑赢大盘86%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "688809",
+      "name": "强一股份",
+      "gain_pct": 3.96,
+      "volume_ratio": 1.24,
+      "turnover": 8.79,
+      "float_mv_yi": 117.06,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.18x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=310.04/MA10=302.69/MA20=274.06"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价81min/跑赢大盘76%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "000603",
+      "name": "盛达资源",
+      "gain_pct": 4.86,
+      "volume_ratio": 1.03,
+      "turnover": 6.68,
+      "float_mv_yi": 189.95,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.06x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=27.07/MA10=26.80/MA20=25.49"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价26min/跑赢大盘88%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "002727",
+      "name": "一心堂",
+      "gain_pct": 3.24,
+      "volume_ratio": 1.42,
+      "turnover": 5.28,
+      "float_mv_yi": 55.72,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.22x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=13.72/MA10=13.53/MA20=13.36"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价32min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300331",
+      "name": "苏大维格",
+      "gain_pct": 3.2,
+      "volume_ratio": 1.53,
+      "turnover": 8.79,
+      "float_mv_yi": 73.86,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.33x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=31.82/MA10=32.71/MA20=31.26"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价95min/跑赢大盘69%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
