@@ -1,0 +1,153 @@
+{
+  "scan_time": "2026-12-25T22:20:21.730718",
+  "date": "2026-12-25",
+  "time_tag": "2220",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "600619",
+      "name": "海立股份",
+      "gain_pct": 3.01,
+      "volume_ratio": 1.69,
+      "turnover": 6.95,
+      "float_mv_yi": 113.4,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.41x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=14.19/MA10=14.16/MA20=14.87"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价190min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "000032",
+      "name": "深桑达Ａ",
+      "gain_pct": 4.36,
+      "volume_ratio": 1.78,
+      "turnover": 6.49,
+      "float_mv_yi": 136.59,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.53x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=11.26/MA10=11.11/MA20=11.10"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价105min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002733",
+      "name": "雄韬股份",
+      "gain_pct": 4.17,
+      "volume_ratio": 4.54,
+      "turnover": 6.89,
+      "float_mv_yi": 53.45,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能2.66x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=14.17/MA10=14.19/MA20=14.11"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价106min/跑赢大盘73%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "003010",
+      "name": "若羽臣",
+      "gain_pct": 4.34,
+      "volume_ratio": 1.23,
+      "turnover": 5.86,
+      "float_mv_yi": 61.37,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.07x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=27.21/MA10=30.21/MA20=29.69"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价36min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "300127",
+      "name": "银河磁体",
+      "gain_pct": 3.87,
+      "volume_ratio": 1.55,
+      "turnover": 6.54,
+      "float_mv_yi": 53.02,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.29x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=22.13/MA10=21.62/MA20=21.56"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价256min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
