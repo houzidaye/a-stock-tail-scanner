@@ -1,0 +1,210 @@
+{
+  "scan_time": "2026-12-29T01:14:54.766023",
+  "date": "2026-12-29",
+  "time_tag": "0114",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "600626",
+      "name": "申达股份",
+      "gain_pct": 3.07,
+      "volume_ratio": 1.64,
+      "turnover": 5.21,
+      "float_mv_yi": 57.72,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.36x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=4.14/MA10=4.02/MA20=3.89"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价112min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "000711",
+      "name": "京蓝科技",
+      "gain_pct": 3.31,
+      "volume_ratio": 1.39,
+      "turnover": 5.43,
+      "float_mv_yi": 88.39,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.25x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=3.70/MA10=3.84/MA20=4.17"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价199min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "002122",
+      "name": "汇洲智能",
+      "gain_pct": 3.4,
+      "volume_ratio": 1.35,
+      "turnover": 5.47,
+      "float_mv_yi": 54.44,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.38x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=2.79/MA10=2.85/MA20=3.04"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价94min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002232",
+      "name": "启明信息",
+      "gain_pct": 3.34,
+      "volume_ratio": 1.57,
+      "turnover": 6.33,
+      "float_mv_yi": 60.63,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.41x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=14.20/MA10=13.93/MA20=13.80"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价92min/跑赢大盘50%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "002980",
+      "name": "华盛昌",
+      "gain_pct": 3.35,
+      "volume_ratio": 1.22,
+      "turnover": 6.31,
+      "float_mv_yi": 56.53,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.18x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=56.78/MA10=61.36/MA20=65.32"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价45min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300570",
+      "name": "太辰光",
+      "gain_pct": 4.55,
+      "volume_ratio": 1.09,
+      "turnover": 9.34,
+      "float_mv_yi": 199.42,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.06x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=106.15/MA10=117.70/MA20=125.14"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价24min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300779",
+      "name": "惠城环保",
+      "gain_pct": 3.17,
+      "volume_ratio": 1.66,
+      "turnover": 6.54,
+      "float_mv_yi": 54.35,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.44x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=22.24/MA10=23.05/MA20=24.42"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价183min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
