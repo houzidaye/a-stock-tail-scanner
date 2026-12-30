@@ -1,0 +1,206 @@
+{
+  "scan_time": "2026-12-30T22:42:14.487881",
+  "date": "2026-12-30",
+  "time_tag": "2242",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "601678",
+      "name": "滨化股份",
+      "gain_pct": 3.0,
+      "volume_ratio": 2.41,
+      "turnover": 5.12,
+      "float_mv_yi": 91.94,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.75x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=4.29/MA10=4.27/MA20=4.30"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价135min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "688225",
+      "name": "亚信集团",
+      "gain_pct": 3.88,
+      "volume_ratio": 1.14,
+      "turnover": 7.05,
+      "float_mv_yi": 80.4,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.04x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=18.60/MA10=17.46/MA20=15.96"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价180min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "688275",
+      "name": "万润新能",
+      "gain_pct": 3.1,
+      "volume_ratio": 2.46,
+      "turnover": 5.59,
+      "float_mv_yi": 51.62,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.83x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=41.30/MA10=42.08/MA20=42.77"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价135min/跑赢大盘83%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002232",
+      "name": "启明信息",
+      "gain_pct": 4.87,
+      "volume_ratio": 1.78,
+      "turnover": 9.79,
+      "float_mv_yi": 66.84,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.38x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.17/MA10=14.47/MA20=14.13"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价80min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "002929",
+      "name": "润建股份",
+      "gain_pct": 4.07,
+      "volume_ratio": 2.23,
+      "turnover": 7.07,
+      "float_mv_yi": 99.82,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.79x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=44.81/MA10=46.04/MA20=47.99"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价225min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002935",
+      "name": "天奥电子",
+      "gain_pct": 4.23,
+      "volume_ratio": 2.49,
+      "turnover": 8.28,
+      "float_mv_yi": 67.45,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.77x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.09/MA10=14.91/MA20=14.31"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价187min/跑赢大盘71%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "301487",
+      "name": "盟固利",
+      "gain_pct": 4.71,
+      "volume_ratio": 1.12,
+      "turnover": 6.76,
+      "float_mv_yi": 77.58,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.07x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=16.79/MA10=16.57/MA20=16.43"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价76min/跑赢大盘64%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
